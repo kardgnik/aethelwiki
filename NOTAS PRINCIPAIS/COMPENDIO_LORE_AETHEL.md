@@ -22,6 +22,7 @@ O maior e mais populoso continente, caracterizado por sua diversidade de povos, 
 1. **[[WoolRed]]**: Reino do norte, de cultura estritamente militarista e populista, com controle estatal rigoroso sobre a economia, sob a regência do **Rei Larius III**. Berço de forças militares de elite como o pelotão *Força Fantasma* (ao qual pertenceu [[Shuro Izagi]]).
 2. **[[Raphlue]]**: Reino tecnocrata e elitista, governado pelo Conselho Regente de 6 irmãos desde a deposição de seu antigo monarca. Um polo de estudos arcanos e intrigas de poder, abrigando a cidade portuária de **Raphlufen** (ou Rafen) e o templo subterrâneo da **[[Ordem das Perspectivas]]**.
 3. **[[Belvária]]**: Soberana e próspera cidade-estado independente situada nos férteis vales centrais, governada pela enigmática Rainha **[[Lordia]]** (veterana da [[A Vanguarda|Vanguarda]], outrora amante de [[Kard]] e [[Yasuri]], e uma das Três Chaves Vivas da [[Biblioteca Sagrada]]).
+4. **[[Vale de Virelia]]**: Região fértil e independente célebre por suas rotas comerciais e extensos vinhedos, lar da tradicional **[[Casa Rosenvall]]** (sede em [[Videira Branca]], produtora dos vinhos *Rubi da Colina* e *Coroa Rubra*).
 
 ### [[Solsis]] (O Continente Glacial)
 Continente congelado e inóspito, dominado de ponta a ponta por uma gigantesca cadeia montanhosa que impede a passagem terrestre direta. A travessia só é possível por duas rotas:
@@ -123,5 +124,5 @@ Três divindades primordiais cujos cultos foram obscurecidos pelo tempo, mas cuj
 - **[[Shuro Izagi]]**: Guerreiro veterano de WoolRed, ex-membro do pelotão suicida *Força Fantasma*, guiado pela busca por honra e ajuste de contas militares.
 - **[[Vaelyra Noctharis]]**: Bruxa Shadar-Kai nascida nas sombras de Gold City e formada em Deorum, ligada por pacto à entidade enigmática **[[Sythrakar]]** e acompanhada por seu pseudodragão **[[Vesper]]**.
 - **[[Zaran]]**: Elfo druida que une forças com a tripulação durante a passagem por Raphlue.
-- **[[Rowan]] ("Rovan")**: Carismática e sagaz barda Tiefling recrutada na Taverna do Javali de Ouro em [[Belvária]] ([[Sessão 12 - Crônicas de Aethel]]).
+- **[[Rowan|Rowan Rosenvall]] ("Rovan")**: Carismática e sagaz barda Tiefling, herdeira fugitiva da **[[Casa Rosenvall]]** do [[Vale de Virelia]] (filha de [[Alaric Rosenvall]] e [[Elowen Rosenvall]]), que vivia sob anonimato em [[Belvária]] há nove meses até ser recrutada na Taverna do Javali de Ouro ([[Sessão 12 - Crônicas de Aethel]]).
 

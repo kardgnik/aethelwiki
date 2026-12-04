@@ -47,3 +47,4 @@ Linha do tempo canônica de nascimentos baseada no ano corrente do mundo de [[Ae
 - **[[Vaelyra Noctharis]]**: Elfa Shadar-kai; longevidade inerente à raça e aos laços com [[Elthra Noctharis]].
 - **[[Vaelor]]**: Nascido em Gold City, sem menção numérica de anos.
 - **[[Morfeus Malick]]**: Aparência estimada entre 50 a 60 anos, mas descrita expressamente no cânone como "uma referência aproximada e não uma certeza física".
+- **[[Rowan|Rowan Rosenvall]]**: Tiefling, herdeira da [[Casa Rosenvall]] do [[Vale de Virelia]] (fugiu de [[Videira Branca]] 9 meses antes dos eventos em [[Belvária]], sem idade numérica declarada).

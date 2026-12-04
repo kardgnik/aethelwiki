@@ -29,3 +29,11 @@ Embora WoolRed e Raphlue vivam em permanente atrito e cobiça territorial, nenhu
 ### Segredos de Belvária
 - **A Verdadeira Face da Rainha:** Sob a elegância da corte, apenas círculos ultra-restritos suspeitam que a Rainha Lordia é uma criatura imortal e sobrenatural.
 - **O Portal da Memória:** Dizem que nas criptas sob o Palácio das Rosas repousam relíquias preservadas do tempo em que Lordia lutou ao lado de [[Kard]] e [[Yasuri]], além de marcas arcanas ligadas à lendária [[Biblioteca Sagrada]].
+
+---
+
+### Locais & Estabelecimentos Notáveis
+- **Palácio das Rosas:** Sede do trono e conselho da Rainha [[Lordia]].
+- **Casa da Moeda de Belvária:** Banco central e custódia real de reservas, outrora chefiado pelo [[Conselheiro Cassian]].
+- **[[Javali de Ouro|Estalagem do Javali de Ouro]]:** Luxuosa hospedaria e taverna nobre gerida pelo anão [[Belisário Forjador]], ponto de encontro da elite local e base do grupo na cidade.
+- **Bazar dos Espelhos:** Grande praça comercial a céu aberto famosa por mercadores arcanos, alquimistas e itens raros.
