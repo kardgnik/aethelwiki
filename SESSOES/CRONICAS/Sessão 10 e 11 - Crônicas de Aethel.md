@@ -1,4 +1,4 @@
-# Sessão 10 - Crônicas de Aethel: A Queda do Templo de Morvai e a Audiência com a Rainha Lordia
+# Sessão 10 e 11 - Crônicas de Aethel (Sessão Dupla): A Queda do Templo de Morvai e a Audiência com a Rainha Lordia
 
 **Campanha:** [[GRUPO 01 - CRONICAS|Crônicas de Aethel]] (D&D 5e - 2024)
 **Transmissão Oficial:** [Assistir no YouTube](https://www.youtube.com/watch?v=jKLAL8Nt7Ns)

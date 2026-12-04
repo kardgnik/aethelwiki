@@ -105,7 +105,7 @@ Três divindades primordiais cujos cultos foram obscurecidos pelo tempo, mas cuj
 ## 5. ORGANIZAÇÕES E FAÇÕES
 
 1. **[[Conselho das Cinzas]]**: A conspiração e força antagônica suprema de Aethel. Dividida rigorosamente entre o **Alto Conselho** (os 5 mais fortes: O Anão de Barba Branca, A Drow de Armadura Negra, O Campeão Orc, O Segundo Gêmeo, O Primeiro Gêmeo — cujos dois líderes de topo detêm o poder quase divino de dividir a própria alma) e o **Baixo Conselho** (os 5 menos fortes: [[Morice]], [[Gul'shar]], [[Utrisis]], [[Eubáfio]], [[Flash]]), operando uma rede continental de corrupção, leilões ilícitos e controle geopolítico.
-2. **[[Ordem das Perspectivas]]**: Seita sediada em Raphlue que prega que a iluminação reside em múltiplas visões sob as bênçãos de [[Vael]], mas cujo templo secreto foi destruído pelos heróis na [[Sessão 10 - Crônicas de Aethel]] e cujo líder, **Thalen Morvai** ([[Thalros]]), foi derrotado, mutilado e preso em [[Belvária]] na [[Sessão 12 - Crônicas de Aethel]].
+2. **[[Ordem das Perspectivas]]**: Seita sediada em Raphlue que prega que a iluminação reside em múltiplas visões sob as bênçãos de [[Vael]], mas cujo templo secreto foi destruído pelos heróis na [[Sessão 10 e 11 - Crônicas de Aethel]] e cujo líder, **Thalen Morvai** ([[Thalros]]), foi derrotado, mutilado e preso em [[Belvária]] na [[Sessão 13 - Crônicas de Aethel]].
 3. **[[Ordem dos Sem-Face]]**: Organização neutra que compreende a "Verdade" como algo prismático e multifacetado, responsável pela criação e treinamento de changelings como [[Nyxen]].
 4. **[[Gatunos do Mar]]**: Linhagem de marinheiros e piratas tabaxi (da qual o Capitão [[Zahari Del Gato]] é herdeiro), com tradição de navegação e acordos com os baixos-fundos.
 5. **[[Companhia das Rosas Negras]]**: Guilda antiga de assassinos e agentes secretos que mantêm rotas e portos sob vigilância silenciosa.
@@ -123,5 +123,5 @@ Três divindades primordiais cujos cultos foram obscurecidos pelo tempo, mas cuj
 - **[[Shuro Izagi]]**: Guerreiro veterano de WoolRed, ex-membro do pelotão suicida *Força Fantasma*, guiado pela busca por honra e ajuste de contas militares.
 - **[[Vaelyra Noctharis]]**: Bruxa Shadar-Kai nascida nas sombras de Gold City e formada em Deorum, ligada por pacto à entidade enigmática **[[Sythrakar]]** e acompanhada por seu pseudodragão **[[Vesper]]**.
 - **[[Zaran]]**: Elfo druida que une forças com a tripulação durante a passagem por Raphlue.
-- **[[Rowan]] ("Rovan")**: Carismática e sagaz barda Tiefling recrutada na Taverna do Javali de Ouro em [[Belvária]] ([[Sessão 11 - Crônicas de Aethel]]).
+- **[[Rowan]] ("Rovan")**: Carismática e sagaz barda Tiefling recrutada na Taverna do Javali de Ouro em [[Belvária]] ([[Sessão 12 - Crônicas de Aethel]]).
 
